@@ -1,0 +1,12 @@
+{
+  "geode": "6.0.0",
+  "gd": { "win": "2.2091", "android": "2.2091" },
+  "id": "player.ai-decor",
+  "name": "AI Decor",
+  "version": "v1.0.0",
+  "developer": "player",
+  "description": "Level styles: presets or AI-generated",
+  "settings": {
+    "api-key": { "type": "string", "name": "Anthropic API key", "default": "" }
+  }
+}
